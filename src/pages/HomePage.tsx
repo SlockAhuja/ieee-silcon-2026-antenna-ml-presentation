@@ -1,14 +1,13 @@
 import { motion } from "motion/react";
 import { Navbar } from "../components/Navbar";
 import { HeroSection } from "../components/HeroSection";
-import { ResearchOverviewSection } from "../components/ResearchOverviewSection";
-import { LiteratureSurveySection } from "../components/LiteratureSurveySection";
-import { MethodologySection } from "../components/MethodologySection";
-import { ResultsSection } from "../components/ResultsSection";
-import { PresentationSection } from "../components/PresentationSection";
-import { ConclusionsSection } from "../components/ConclusionsSection";
-import { ReferencesSection } from "../components/ReferencesSection";
-import { ClosingSection } from "../components/ClosingSection";
+import { AboutResearchSection } from "../components/AboutResearchSection";
+import { FeaturedNTNSection } from "../components/FeaturedNTNSection";
+import { SilconPaperSection } from "../components/SilconPaperSection";
+import { ResearchInterestsSection } from "../components/ResearchInterestsSection";
+import { ResearcherProfilesSection } from "../components/ResearcherProfilesSection";
+import { PublicationsSection } from "../components/PublicationsSection";
+import { ContactSection } from "../components/ContactSection";
 
 export function HomePage() {
   return (
@@ -16,22 +15,20 @@ export function HomePage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.28 }}
-      className="min-h-screen bg-[var(--color-bg)] text-[var(--color-text)]"
+      transition={{ duration: 0.25 }}
+      className="min-h-screen bg-white text-[var(--color-text)]"
     >
       <Navbar />
       <main>
         <HeroSection />
-        <ResearchOverviewSection />
-        <LiteratureSurveySection />
-        <MethodologySection />
-        <ResultsSection />
-        <PresentationSection />
-        <ConclusionsSection />
-        <ReferencesSection />
+        <AboutResearchSection />
+        <FeaturedNTNSection />
+        <SilconPaperSection />
+        <ResearchInterestsSection />
+        <ResearcherProfilesSection />
+        <PublicationsSection />
       </main>
-      <ClosingSection />
+      <ContactSection />
     </motion.div>
   );
 }
-

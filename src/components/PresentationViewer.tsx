@@ -135,13 +135,12 @@ export function PresentationViewer({ mode, initialSlide = 0 }: PresentationViewe
   return (
     <div
       ref={stageRef}
-      className={`${
-        isFullscreen
+      className={`${isFullscreen
           ? "fixed inset-0 z-50 flex flex-col bg-[#071529] text-white p-3 sm:p-5 overflow-y-auto"
           : mode === "standalone"
             ? "min-h-screen flex flex-col bg-[#071529] text-white"
             : "rounded-2xl border border-[var(--color-border-strong)] bg-[#0B1F3A] text-white shadow-[0_24px_60px_-24px_rgba(11,31,58,0.55)] overflow-hidden"
-      }`}
+        }`}
     >
       {/* Top Presenter Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-[#071529]/90 px-4 py-3 sm:px-6">
@@ -185,11 +184,10 @@ export function PresentationViewer({ mode, initialSlide = 0 }: PresentationViewe
             type="button"
             onClick={() => setShowNotes((prev) => !prev)}
             aria-pressed={showNotes}
-            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
-              showNotes
+            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${showNotes
                 ? "border-[var(--color-purple)] bg-[var(--color-purple)]/25 text-white"
                 : "border-white/15 bg-white/5 text-white/85 hover:bg-white/15"
-            }`}
+              }`}
           >
             <NotebookPen className="h-3.5 w-3.5" />
             <span className="hidden sm:inline">Notes</span>
@@ -261,9 +259,8 @@ export function PresentationViewer({ mode, initialSlide = 0 }: PresentationViewe
 
       {/* Main Slide Stage + Optional Presenter Notes */}
       <div
-        className={`flex-1 grid grid-cols-1 ${
-          showNotes ? "lg:grid-cols-12" : ""
-        } gap-4 p-4 sm:p-6 items-center`}
+        className={`flex-1 grid grid-cols-1 ${showNotes ? "lg:grid-cols-12" : ""
+          } gap-4 p-4 sm:p-6 items-center`}
       >
         <div className={showNotes ? "lg:col-span-9" : "mx-auto w-full max-w-6xl"}>
           {/* Strict 16:9 Slide Container */}
@@ -401,11 +398,10 @@ export function PresentationViewer({ mode, initialSlide = 0 }: PresentationViewe
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => goToSlide(idx)}
-                className={`group shrink-0 rounded-lg border p-1 text-left transition-all cursor-pointer ${
-                  isSelected
+                className={`group shrink-0 rounded-lg border p-1 text-left transition-all cursor-pointer ${isSelected
                     ? "border-[var(--color-purple)] bg-white/15 ring-1 ring-[var(--color-purple)]"
                     : "border-white/15 bg-white/5 opacity-75 hover:opacity-100 hover:border-white/40"
-                }`}
+                  }`}
               >
                 <div className="relative h-14 w-24 overflow-hidden rounded bg-white">
                   <img

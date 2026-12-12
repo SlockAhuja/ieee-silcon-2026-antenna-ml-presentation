@@ -1,23 +1,22 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Menu, Presentation, Radio, X } from "lucide-react";
-import { PAPER_META } from "../data/paperData";
 
 const NAV_LINKS = [
-  { href: "#overview", label: "Overview" },
-  { href: "#literature", label: "Literature" },
-  { href: "#methodology", label: "Methodology" },
-  { href: "#results", label: "Results" },
-  { href: "#presentation-viewer", label: "Slides" },
-  { href: "#conclusions", label: "Conclusions" },
-  { href: "#references", label: "References" },
+  { href: "#about", label: "About" },
+  { href: "#featured-6g-ntn", label: "6G NTN" },
+  { href: "#silcon-paper", label: "SILCON 2026" },
+  { href: "#research-interests", label: "Interests" },
+  { href: "#researchers", label: "Researchers" },
+  { href: "#publications", label: "Publications" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--color-border)] bg-white/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[var(--color-border)] bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#top"
@@ -29,20 +28,20 @@ export function Navbar() {
           <div className="leading-tight">
             <div className="flex items-center gap-2">
               <span className="font-display text-sm font-bold tracking-tight text-[var(--color-navy)]">
-                {PAPER_META.conferenceShort}
+                IEEE Research Portfolio
               </span>
-              <span className="rounded bg-[var(--color-purple-soft)] px-1.5 py-0.5 text-[11px] font-semibold text-[var(--color-purple)]">
-                Paper ID: {PAPER_META.paperId}
+              <span className="hidden sm:inline-flex rounded bg-[var(--color-ieee-blue-soft)] px-2 py-0.5 text-[11px] font-semibold text-[var(--color-ieee-blue)]">
+                SILCON 2026 · ID 28
               </span>
             </div>
-            <p className="hidden sm:block text-[11px] text-[var(--color-text-muted)]">
-              915 MHz MPA · ML Predictive Optimization
+            <p className="hidden md:block text-[11px] text-[var(--color-text-muted)]">
+              Antennas · IoT · AI-Enabled 6G NTN
             </p>
           </div>
         </a>
 
-        {/* Desktop navigation */}
-        <nav aria-label="Primary sections" className="hidden lg:flex items-center gap-1">
+        {/* Clean desktop navigation */}
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1">
           {NAV_LINKS.map((item) => (
             <a
               key={item.href}
@@ -57,10 +56,10 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <Link
             to="/presentation"
-            className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-ieee-blue)] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#174AD6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-ieee-blue)]"
+            className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-navy)] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-[var(--color-ieee-blue)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-ieee-blue)]"
           >
             <Presentation className="h-3.5 w-3.5" />
-            <span>Presentation Mode</span>
+            <span>Presentation</span>
           </Link>
 
           <button
@@ -75,10 +74,10 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile drawer */}
+      {/* Mobile navigation drawer */}
       {mobileOpen && (
         <nav
-          aria-label="Mobile sections"
+          aria-label="Mobile navigation"
           className="border-t border-[var(--color-border)] bg-white px-4 py-3 lg:hidden"
         >
           <div className="grid grid-cols-2 gap-1.5">
@@ -98,4 +97,3 @@ export function Navbar() {
     </header>
   );
 }
-
