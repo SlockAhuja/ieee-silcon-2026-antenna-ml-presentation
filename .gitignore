@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.netlify/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/*
+!.vscode/extensions.json
+
+# Keep full accepted manuscript PDF local only (do not publish to public repo)
+public/downloads/IEEE-SILCON-2026-Paper28-Manuscript.pdf

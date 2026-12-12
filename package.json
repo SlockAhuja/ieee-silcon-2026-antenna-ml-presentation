@@ -1,0 +1,44 @@
+{
+  "name": "silicon",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "IEEE",
+    "SILCON-2026",
+    "Antenna-Optimization",
+    "Machine-Learning",
+    "IoT",
+    "React",
+    "Research-Presentation"
+  ],
+  "author": "Slock Ahuja, Praveen Kumar Sharma, Rashmi Jangid, Deepshikha Bhargava",
+  "license": "ISC",
+  "description": "Interactive research presentation website for IEEE SILCON 2026 – Machine Learning-Assisted Predictive Optimization of Antennas for IoT Applications (Paper ID: 28).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SlockAhuja/ieee-silcon-2026-antenna-ml-presentation.git"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "motion": "^15.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
